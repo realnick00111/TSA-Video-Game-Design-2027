@@ -3,14 +3,17 @@
   "resourceVersion": "1.6",
   "name": "Video Game Design 2027",
   "resources": [
+    {"id":{"name":"Bot_Zone","path":"rooms/Bot_Zone/Bot_Zone.yy",},"order":1,},
     {"id":{"name":"sp_temp_player","path":"sprites/sp_temp_player/sp_temp_player.yy",},"order":0,},
     {"id":{"name":"sp_temp_bot","path":"sprites/sp_temp_bot/sp_temp_bot.yy",},"order":2,},
     {"id":{"name":"sp_temp_kchair","path":"sprites/sp_temp_kchair/sp_temp_kchair.yy",},"order":1,},
     {"id":{"name":"obj_temp_player","path":"objects/obj_temp_player/obj_temp_player.yy",},"order":2,},
     {"id":{"name":"obj_temp_kchair","path":"objects/obj_temp_kchair/obj_temp_kchair.yy",},"order":1,},
+    {"id":{"name":"obj_move_point","path":"objects/obj_move_point/obj_move_point.yy",},"order":4,},
     {"id":{"name":"obj_temp_bot","path":"objects/obj_temp_bot/obj_temp_bot.yy",},"order":0,},
     {"id":{"name":"obj_temp_launch_button","path":"objects/obj_temp_launch_button/obj_temp_launch_button.yy",},"order":3,},
     {"id":{"name":"sp_temp_launch_button","path":"sprites/sp_temp_launch_button/sp_temp_launch_button.yy",},"order":3,},
+    {"id":{"name":"sp_temp_move_point","path":"sprites/sp_temp_move_point/sp_temp_move_point.yy",},"order":4,},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},"order":0,},
   ],
   "Options": [
@@ -24,7 +27,7 @@
     {"name":"operagx","path":"options/operagx/options_operagx.yy",},
     {"name":"Main","path":"options/main/options_main.yy",},
   ],
-  "defaultScriptType": 0,
+  "defaultScriptType": 1,
   "isEcma": false,
   "configs": {
     "name": "Default",
@@ -32,6 +35,7 @@
   },
   "RoomOrderNodes": [
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"Bot_Zone","path":"rooms/Bot_Zone/Bot_Zone.yy",},},
   ],
   "Folders": [
     {"resourceType":"GMFolder","resourceVersion":"1.0","name":"Animation Curves","folderPath":"folders/Animation Curves.yy","order":0,},
