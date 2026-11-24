@@ -3,7 +3,6 @@
   "resourceVersion": "1.6",
   "name": "Video Game Design 2027",
   "resources": [
-    {"id":{"name":"Bot_Zone","path":"rooms/Bot_Zone/Bot_Zone.yy",},"order":1,},
     {"id":{"name":"sp_temp_player","path":"sprites/sp_temp_player/sp_temp_player.yy",},"order":0,},
     {"id":{"name":"sp_temp_bot","path":"sprites/sp_temp_bot/sp_temp_bot.yy",},"order":2,},
     {"id":{"name":"sp_temp_kchair","path":"sprites/sp_temp_kchair/sp_temp_kchair.yy",},"order":1,},
@@ -35,7 +34,6 @@
   },
   "RoomOrderNodes": [
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
-    {"roomId":{"name":"Bot_Zone","path":"rooms/Bot_Zone/Bot_Zone.yy",},},
   ],
   "Folders": [
     {"resourceType":"GMFolder","resourceVersion":"1.0","name":"Animation Curves","folderPath":"folders/Animation Curves.yy","order":0,},
