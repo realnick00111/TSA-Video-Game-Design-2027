@@ -1,5 +1,6 @@
-/// @description Insert description here
-// You can write your code in this editor
+//remove the newest point if there
 
-instance_destroy(points[array_length(points) - 1]);
-array_delete(points, array_length(points)-1, 1);
+if(array_length(points) != 0){
+	instance_destroy(points[array_length(points) - 1]);
+	array_delete(points, array_length(points)-1, 1);
+}
