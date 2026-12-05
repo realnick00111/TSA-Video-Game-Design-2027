@@ -1,1 +1,1 @@
-respawn_bot()
+respawn()

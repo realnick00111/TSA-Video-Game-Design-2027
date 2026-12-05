@@ -3,6 +3,7 @@
 depth = -4
 
 points = [];
+tick = false
 
 lastx = x
 lasty = y

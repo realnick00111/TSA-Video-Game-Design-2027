@@ -1,3 +1,6 @@
+// finds pair
+
+
 
 //type sprite set
 if(type_id == 0){
@@ -5,5 +8,4 @@ if(type_id == 0){
 } else {
 	sprite_index = sp_portial_B
 }
-
-is_mooving = true
+tick = false

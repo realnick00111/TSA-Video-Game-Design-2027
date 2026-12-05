@@ -1,5 +1,4 @@
 
-
-instance_destroy()
+room_goto(level_return_to)
 
 

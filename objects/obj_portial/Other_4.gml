@@ -1,6 +1,4 @@
-/// @description Insert description here
-// You can write your code in this editor
-
-
-
+//finds pair
 pair = find_partner(id, obj_portial)
+
+

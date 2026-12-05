@@ -1,4 +1,4 @@
-
+tick = false
 lastx = x
 lasty = y
 

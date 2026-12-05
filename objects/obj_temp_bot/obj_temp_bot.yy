@@ -35,7 +35,7 @@
   ],
   "overriddenProperties": [],
   "parent": {
-    "name": "Objects",
-    "path": "folders/Objects.yy",
+    "name": "Puzzel Peaces",
+    "path": "folders/Objects/Puzzel Peaces.yy",
   },
 }
