@@ -8,8 +8,8 @@
   "name":"obj_goal",
   "overriddenProperties":[],
   "parent":{
-    "name":"Puzzel Peaces",
-    "path":"folders/Objects/Puzzel Peaces.yy",
+    "name":"bot",
+    "path":"folders/Objects/bot.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -1,3 +1,1 @@
-// the man that moves and interacts with world 
- move_speed = 4;
-
+move_speed = 4;
