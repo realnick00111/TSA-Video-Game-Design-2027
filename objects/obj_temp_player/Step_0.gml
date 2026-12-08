@@ -11,7 +11,6 @@ if (movex != 0 || movey != 0) {
 }
 
 
-var move_speed = 4;
 x += movex * move_speed;
 y += movey * move_speed;
 
