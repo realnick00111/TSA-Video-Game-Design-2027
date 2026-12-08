@@ -1,0 +1,42 @@
+{
+  "$GMTileSet":"v1",
+  "%Name":"astro_ground",
+  "autoTileSets":[
+    {"$GMAutoTileSet":"","%Name":"ground","closed_edge":false,"name":"ground","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[66,69,68,34,37,65,100,33,36,101,67,35,98,97,99,0,],},
+    {"$GMAutoTileSet":"","%Name":"path","closed_edge":false,"name":"path","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[194,197,196,162,165,193,228,161,164,229,195,163,226,225,227,0,],},
+    {"$GMAutoTileSet":"","%Name":"bourder","closed_edge":false,"name":"bourder","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[322,325,324,290,293,321,356,289,292,357,323,291,354,353,355,0,],},
+  ],
+  "macroPageTiles":{
+    "SerialiseHeight":0,
+    "SerialiseWidth":0,
+    "TileSerialiseData":[],
+  },
+  "name":"astro_ground",
+  "out_columns":32,
+  "out_tilehborder":2,
+  "out_tilevborder":2,
+  "parent":{
+    "name":"Tile Sets",
+    "path":"folders/Tile Sets.yy",
+  },
+  "resourceType":"GMTileSet",
+  "resourceVersion":"2.0",
+  "spriteId":{
+    "name":"sp_astro_ground",
+    "path":"sprites/sp_astro_ground/sp_astro_ground.yy",
+  },
+  "spriteNoExport":false,
+  "textureGroupId":{
+    "name":"Default",
+    "path":"texturegroups/Default",
+  },
+  "tileAnimationFrames":[],
+  "tileAnimationSpeed":15.0,
+  "tileHeight":16,
+  "tilehsep":0,
+  "tilevsep":0,
+  "tileWidth":16,
+  "tilexoff":0,
+  "tileyoff":0,
+  "tile_count":1024,
+}

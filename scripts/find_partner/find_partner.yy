@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"find_partner",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"find_partner",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

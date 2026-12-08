@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"is_leagal_move",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"is_leagal_move",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
