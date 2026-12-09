@@ -9,8 +9,8 @@
   "name":"obj_level_swich",
   "overriddenProperties":[],
   "parent":{
-    "name":"obj player peces",
-    "path":"folders/Objects/obj player peces.yy",
+    "name":"player",
+    "path":"folders/Objects/player.yy",
   },
   "parentObjectId":null,
   "persistent":true,
