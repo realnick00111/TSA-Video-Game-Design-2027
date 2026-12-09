@@ -1,0 +1,42 @@
+{
+  "$GMTileSet":"v1",
+  "%Name":"ship_ground",
+  "autoTileSets":[
+    {"$GMAutoTileSet":"","%Name":"spaceShip_ground","closed_edge":false,"name":"spaceShip_ground","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[66,0,0,34,0,65,0,33,0,0,67,35,98,97,99,0,],},
+    {"$GMAutoTileSet":"","%Name":"spaceShip_border","closed_edge":false,"name":"spaceShip_border","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[72,0,0,40,0,71,0,39,0,0,73,41,104,103,105,0,],},
+    {"$GMAutoTileSet":"","%Name":"spaceShip_wall","closed_edge":false,"name":"spaceShip_wall","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[78,78,78,46,78,77,78,45,78,78,79,47,110,109,111,0,],},
+  ],
+  "macroPageTiles":{
+    "SerialiseHeight":0,
+    "SerialiseWidth":0,
+    "TileSerialiseData":[],
+  },
+  "name":"ship_ground",
+  "out_columns":32,
+  "out_tilehborder":2,
+  "out_tilevborder":2,
+  "parent":{
+    "name":"Tile Sets",
+    "path":"folders/Tile Sets.yy",
+  },
+  "resourceType":"GMTileSet",
+  "resourceVersion":"2.0",
+  "spriteId":{
+    "name":"ship",
+    "path":"sprites/ship/ship.yy",
+  },
+  "spriteNoExport":false,
+  "textureGroupId":{
+    "name":"Default",
+    "path":"texturegroups/Default",
+  },
+  "tileAnimationFrames":[],
+  "tileAnimationSpeed":15.0,
+  "tileHeight":16,
+  "tilehsep":0,
+  "tilevsep":0,
+  "tileWidth":16,
+  "tilexoff":0,
+  "tileyoff":0,
+  "tile_count":1024,
+}

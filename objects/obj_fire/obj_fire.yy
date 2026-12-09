@@ -32,8 +32,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sp_temp_next_spot",
-    "path":"sprites/sp_temp_next_spot/sp_temp_next_spot.yy",
+    "name":"sp_bullet",
+    "path":"sprites/sp_bullet/sp_bullet.yy",
   },
   "spriteMaskId":null,
   "visible":true,

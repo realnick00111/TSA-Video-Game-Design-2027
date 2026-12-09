@@ -1,1 +1,0 @@
-targetRoom = Open_world
