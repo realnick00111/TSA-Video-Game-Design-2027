@@ -32,6 +32,7 @@
     {"name":"Select_level_room","order":3,"path":"rooms/Select_level_room/Select_level_room.yy",},
     {"name":"Space_Ship","order":6,"path":"rooms/Space_Ship/Space_Ship.yy",},
     {"name":"test_puzzel_room","order":5,"path":"rooms/test_puzzel_room/test_puzzel_room.yy",},
+    {"name":"test","order":11,"path":"rooms/test/test.yy",},
     {"name":"find_partner","order":6,"path":"scripts/find_partner/find_partner.yy",},
     {"name":"hit_ice","order":7,"path":"scripts/hit_ice/hit_ice.yy",},
     {"name":"is_leagal_move","order":1,"path":"scripts/is_leagal_move/is_leagal_move.yy",},

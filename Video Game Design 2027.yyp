@@ -71,6 +71,7 @@
     {"id":{"name":"Select_level_room","path":"rooms/Select_level_room/Select_level_room.yy",},},
     {"id":{"name":"Space_Ship","path":"rooms/Space_Ship/Space_Ship.yy",},},
     {"id":{"name":"test_puzzel_room","path":"rooms/test_puzzel_room/test_puzzel_room.yy",},},
+    {"id":{"name":"test","path":"rooms/test/test.yy",},},
     {"id":{"name":"find_partner","path":"scripts/find_partner/find_partner.yy",},},
     {"id":{"name":"hit_ice","path":"scripts/hit_ice/hit_ice.yy",},},
     {"id":{"name":"is_leagal_move","path":"scripts/is_leagal_move/is_leagal_move.yy",},},
@@ -126,6 +127,7 @@
     {"roomId":{"name":"Open_world","path":"rooms/Open_world/Open_world.yy",},},
     {"roomId":{"name":"Level_4","path":"rooms/Level_4/Level_4.yy",},},
     {"roomId":{"name":"Level_5","path":"rooms/Level_5/Level_5.yy",},},
+    {"roomId":{"name":"test","path":"rooms/test/test.yy",},},
   ],
   "templateType":null,
   "TextureGroups":[
