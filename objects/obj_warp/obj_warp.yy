@@ -9,8 +9,8 @@
   "name":"obj_warp",
   "overriddenProperties":[],
   "parent":{
-    "name":"player",
-    "path":"folders/Objects/player.yy",
+    "name":"obj player peces",
+    "path":"folders/Objects/obj player peces.yy",
   },
   "parentObjectId":null,
   "persistent":false,

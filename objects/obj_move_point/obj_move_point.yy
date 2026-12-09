@@ -8,8 +8,8 @@
   "name":"obj_move_point",
   "overriddenProperties":[],
   "parent":{
-    "name":"bot",
-    "path":"folders/Objects/bot.yy",
+    "name":"Puzzel Peaces",
+    "path":"folders/Objects/Puzzel Peaces.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -10,8 +10,8 @@
   "name":"obj_portial",
   "overriddenProperties":[],
   "parent":{
-    "name":"bot",
-    "path":"folders/Objects/bot.yy",
+    "name":"Puzzel Peaces",
+    "path":"folders/Objects/Puzzel Peaces.yy",
   },
   "parentObjectId":null,
   "persistent":false,
