@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sp_grid",
-    "path":"sprites/sp_grid/sp_grid.yy",
+    "name":"sp_ground_nineslice",
+    "path":"sprites/sp_ground_nineslice/sp_ground_nineslice.yy",
   },
   "spriteMaskId":null,
   "visible":true,

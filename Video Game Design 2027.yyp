@@ -71,6 +71,7 @@
     {"id":{"name":"Select_level_room","path":"rooms/Select_level_room/Select_level_room.yy",},},
     {"id":{"name":"Space_Ship","path":"rooms/Space_Ship/Space_Ship.yy",},},
     {"id":{"name":"test_puzzel_room","path":"rooms/test_puzzel_room/test_puzzel_room.yy",},},
+    {"id":{"name":"test","path":"rooms/test/test.yy",},},
     {"id":{"name":"find_partner","path":"scripts/find_partner/find_partner.yy",},},
     {"id":{"name":"hit_ice","path":"scripts/hit_ice/hit_ice.yy",},},
     {"id":{"name":"is_leagal_move","path":"scripts/is_leagal_move/is_leagal_move.yy",},},
@@ -88,6 +89,7 @@
     {"id":{"name":"sp_giser_on","path":"sprites/sp_giser_on/sp_giser_on.yy",},},
     {"id":{"name":"sp_goal","path":"sprites/sp_goal/sp_goal.yy",},},
     {"id":{"name":"sp_grid","path":"sprites/sp_grid/sp_grid.yy",},},
+    {"id":{"name":"sp_ground_nineslice","path":"sprites/sp_ground_nineslice/sp_ground_nineslice.yy",},},
     {"id":{"name":"sp_ground","path":"sprites/sp_ground/sp_ground.yy",},},
     {"id":{"name":"sp_hole_empty","path":"sprites/sp_hole_empty/sp_hole_empty.yy",},},
     {"id":{"name":"sp_hole_full","path":"sprites/sp_hole_full/sp_hole_full.yy",},},
@@ -125,6 +127,7 @@
     {"roomId":{"name":"Open_world","path":"rooms/Open_world/Open_world.yy",},},
     {"roomId":{"name":"Level_4","path":"rooms/Level_4/Level_4.yy",},},
     {"roomId":{"name":"Level_5","path":"rooms/Level_5/Level_5.yy",},},
+    {"roomId":{"name":"test","path":"rooms/test/test.yy",},},
   ],
   "templateType":null,
   "TextureGroups":[
