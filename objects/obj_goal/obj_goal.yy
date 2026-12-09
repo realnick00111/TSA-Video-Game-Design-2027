@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sp_goal",
-    "path":"sprites/sp_goal/sp_goal.yy",
+    "name":"sp_goal20",
+    "path":"sprites/sp_goal20/sp_goal20.yy",
   },
   "spriteMaskId":null,
   "visible":true,
