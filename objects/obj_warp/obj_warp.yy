@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sp_warp",
-    "path":"sprites/sp_warp/sp_warp.yy",
+    "name":"warppad",
+    "path":"sprites/warppad/warppad.yy",
   },
   "spriteMaskId":null,
   "visible":true,

@@ -32,8 +32,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sp_temp_player",
-    "path":"sprites/sp_temp_player/sp_temp_player.yy",
+    "name":"sp_bob",
+    "path":"sprites/sp_bob/sp_bob.yy",
   },
   "spriteMaskId":null,
   "visible":true,

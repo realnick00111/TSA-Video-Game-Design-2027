@@ -35,8 +35,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sp_temp_bot",
-    "path":"sprites/sp_temp_bot/sp_temp_bot.yy",
+    "name":"botNew",
+    "path":"sprites/botNew/botNew.yy",
   },
   "spriteMaskId":null,
   "visible":true,

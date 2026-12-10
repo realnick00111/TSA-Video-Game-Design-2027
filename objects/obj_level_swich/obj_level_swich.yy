@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sp_level_swich",
-    "path":"sprites/sp_level_swich/sp_level_swich.yy",
+    "name":"console",
+    "path":"sprites/console/console.yy",
   },
   "spriteMaskId":null,
   "visible":true,
