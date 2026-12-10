@@ -7,6 +7,16 @@ if (movex != 0 || movey != 0) {
     movex /= distance;
     movey /= distance;
 }
+//asinge the new sprite 
+if (movex != 0) {
+    if (movex > 0) sprite_index = spA_bob_right;
+    else           sprite_index = sp_bob_left;
+} else if (movey != 0) {
+    if (movey > 0) sprite_index = sp_bob_down;
+    else           sprite_index = sp_bob_up;
+} else {
+    sprite_index = sp_bob;
+}
 
 
 x += movex * move_speed;
