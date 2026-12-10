@@ -1,17 +1,14 @@
 {
   "FolderOrderSettings":[
-<<<<<<< HEAD
     {"name":"Cosmetics","order":6,"path":"folders/Objects/Cosmetics.yy",},
     {"name":"Puzzel levels","order":10,"path":"folders/Rooms/Puzzel levels.yy",},
     {"name":"Particles","order":8,"path":"folders/Sprites/Particles.yy",},
-=======
     {"name":"Astroid","order":6,"path":"folders/Objects/Astroid.yy",},
     {"name":"Puzzel levels","order":10,"path":"folders/Rooms/Puzzel levels.yy",},
     {"name":"player","order":5,"path":"folders/Sprites/Sprites player peces/player.yy",},
     {"name":"Color Pallets","order":8,"path":"folders/Scripts/Color Pallets.yy",},
     {"name":"Astroids","order":8,"path":"folders/Sprites/Astroids.yy",},
     {"name":"Walls","order":8,"path":"folders/Sprites/Astroids/Walls.yy",},
->>>>>>> origin/main
     {"name":"Sprites world","order":7,"path":"folders/Sprites/Sprites world.yy",},
   ],
   "ResourceOrderSettings":[
@@ -103,12 +100,9 @@
     {"name":"Sprite29","order":1,"path":"sprites/Sprite29/Sprite29.yy",},
     {"name":"warppad","order":4,"path":"sprites/warppad/warppad.yy",},
     {"name":"Sprite32","order":3,"path":"sprites/Sprite32/Sprite32.yy",},
-<<<<<<< HEAD
     {"name":"sprStar1","order":1,"path":"sprites/sprStar1/sprStar1.yy",},
     {"name":"sprStar2","order":2,"path":"sprites/sprStar2/sprStar2.yy",},
-=======
     {"name":"astroid_ground","order":2,"path":"tilesets/astroid_ground/astroid_ground.yy",},
->>>>>>> origin/main
     {"name":"ship_ground","order":1,"path":"tilesets/ship_ground/ship_ground.yy",},
   ],
 }
