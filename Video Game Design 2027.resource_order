@@ -99,7 +99,6 @@
     {"name":"spA_bob_right","order":2,"path":"sprites/spA_bob_right/spA_bob_right.yy",},
     {"name":"Sprite29","order":1,"path":"sprites/Sprite29/Sprite29.yy",},
     {"name":"warppad","order":4,"path":"sprites/warppad/warppad.yy",},
-    {"name":"Sprite32","order":3,"path":"sprites/Sprite32/Sprite32.yy",},
     {"name":"sprStar1","order":1,"path":"sprites/sprStar1/sprStar1.yy",},
     {"name":"sprStar2","order":2,"path":"sprites/sprStar2/sprStar2.yy",},
     {"name":"astroid_ground","order":2,"path":"tilesets/astroid_ground/astroid_ground.yy",},
