@@ -6,3 +6,4 @@ if (object_exists(obj_temp_bot)) {
 } else {
 	//ideally a warning	
 }
+alarm_set(0,30)

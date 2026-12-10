@@ -1,5 +1,8 @@
 {
   "FolderOrderSettings":[
+    {"name":"Cosmetics","order":6,"path":"folders/Objects/Cosmetics.yy",},
+    {"name":"Puzzel levels","order":10,"path":"folders/Rooms/Puzzel levels.yy",},
+    {"name":"Particles","order":8,"path":"folders/Sprites/Particles.yy",},
     {"name":"Astroid","order":6,"path":"folders/Objects/Astroid.yy",},
     {"name":"Puzzel levels","order":10,"path":"folders/Rooms/Puzzel levels.yy",},
     {"name":"player","order":5,"path":"folders/Sprites/Sprites player peces/player.yy",},
@@ -29,6 +32,9 @@
     {"name":"obj_temp_player","order":2,"path":"objects/obj_temp_player/obj_temp_player.yy",},
     {"name":"obj_wall","order":13,"path":"objects/obj_wall/obj_wall.yy",},
     {"name":"obj_warp","order":1,"path":"objects/obj_warp/obj_warp.yy",},
+    {"name":"Object21","order":5,"path":"objects/Object21/Object21.yy",},
+    {"name":"objParticleController","order":1,"path":"objects/objParticleController/objParticleController.yy",},
+    {"name":"objStar","order":2,"path":"objects/objStar/objStar.yy",},
     {"name":"Level_2","order":1,"path":"rooms/Level_2/Level_2.yy",},
     {"name":"Level_3","order":2,"path":"rooms/Level_3/Level_3.yy",},
     {"name":"Level_4","order":6,"path":"rooms/Level_4/Level_4.yy",},
@@ -93,7 +99,8 @@
     {"name":"spA_bob_right","order":2,"path":"sprites/spA_bob_right/spA_bob_right.yy",},
     {"name":"Sprite29","order":1,"path":"sprites/Sprite29/Sprite29.yy",},
     {"name":"warppad","order":4,"path":"sprites/warppad/warppad.yy",},
-    {"name":"Sprite32","order":3,"path":"sprites/Sprite32/Sprite32.yy",},
+    {"name":"sprStar1","order":1,"path":"sprites/sprStar1/sprStar1.yy",},
+    {"name":"sprStar2","order":2,"path":"sprites/sprStar2/sprStar2.yy",},
     {"name":"astroid_ground","order":2,"path":"tilesets/astroid_ground/astroid_ground.yy",},
     {"name":"ship_ground","order":1,"path":"tilesets/ship_ground/ship_ground.yy",},
   ],
