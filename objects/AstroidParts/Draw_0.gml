@@ -1,1 +1,0 @@
-pallette_draw_astroid()
