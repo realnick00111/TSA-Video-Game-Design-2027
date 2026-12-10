@@ -1,6 +1,8 @@
 {
   "FolderOrderSettings":[
+    {"name":"Cosmetics","order":6,"path":"folders/Objects/Cosmetics.yy",},
     {"name":"Puzzel levels","order":10,"path":"folders/Rooms/Puzzel levels.yy",},
+    {"name":"Particles","order":8,"path":"folders/Sprites/Particles.yy",},
     {"name":"Sprites world","order":7,"path":"folders/Sprites/Sprites world.yy",},
   ],
   "ResourceOrderSettings":[
@@ -13,8 +15,8 @@
     {"name":"obj_hole","order":7,"path":"objects/obj_hole/obj_hole.yy",},
     {"name":"obj_ice","order":9,"path":"objects/obj_ice/obj_ice.yy",},
     {"name":"obj_lava","order":6,"path":"objects/obj_lava/obj_lava.yy",},
-    {"name":"obj_portial","order":9,"path":"objects/obj_portial/obj_portial.yy",},
     {"name":"obj_move_point","order":12,"path":"objects/obj_move_point/obj_move_point.yy",},
+    {"name":"obj_portial","order":9,"path":"objects/obj_portial/obj_portial.yy",},
     {"name":"obj_spawn","order":4,"path":"objects/obj_spawn/obj_spawn.yy",},
     {"name":"obj_spike","order":1,"path":"objects/obj_spike/obj_spike.yy",},
     {"name":"obj_temp_bot","order":10,"path":"objects/obj_temp_bot/obj_temp_bot.yy",},
@@ -23,6 +25,7 @@
     {"name":"obj_temp_player","order":2,"path":"objects/obj_temp_player/obj_temp_player.yy",},
     {"name":"obj_wall","order":13,"path":"objects/obj_wall/obj_wall.yy",},
     {"name":"obj_warp","order":1,"path":"objects/obj_warp/obj_warp.yy",},
+    {"name":"Object21","order":5,"path":"objects/Object21/Object21.yy",},
     {"name":"Level_2","order":1,"path":"rooms/Level_2/Level_2.yy",},
     {"name":"Level_3","order":2,"path":"rooms/Level_3/Level_3.yy",},
     {"name":"Level_4","order":6,"path":"rooms/Level_4/Level_4.yy",},
