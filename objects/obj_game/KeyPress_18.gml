@@ -1,0 +1,1 @@
+global.COLOR_PALLETS.ASTROID.index += 1
