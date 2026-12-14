@@ -2,7 +2,7 @@
   "$GMSprite":"v2",
   "%Name":"sp_astroid_wall_tileset",
   "bboxMode":0,
-  "bbox_bottom":191,
+  "bbox_bottom":255,
   "bbox_left":0,
   "bbox_right":255,
   "bbox_top":0,
@@ -16,7 +16,7 @@
   ],
   "gridX":0,
   "gridY":0,
-  "height":192,
+  "height":256,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"d15c0333-15b1-47db-8908-cc429fd8bf62","blendMode":0,"displayName":"default","isLocked":false,"name":"d15c0333-15b1-47db-8908-cc429fd8bf62","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
