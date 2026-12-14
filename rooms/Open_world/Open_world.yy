@@ -64,8 +64,8 @@
   ],
   "name":"Open_world",
   "parent":{
-    "name":"Rooms",
-    "path":"folders/Rooms.yy",
+    "name":"player world",
+    "path":"folders/Rooms/player world.yy",
   },
   "parentRoom":null,
   "physicsSettings":{
