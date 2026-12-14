@@ -1,13 +1,16 @@
 {
   "$GMObject":"",
-  "%Name":"Object21",
-  "eventList":[],
+  "%Name":"obj_space_ship",
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
-  "name":"Object21",
+  "name":"obj_space_ship",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"cutscene",
+    "path":"folders/Objects/cutscene.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -27,7 +30,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"sp_space_ship",
+    "path":"sprites/sp_space_ship/sp_space_ship.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

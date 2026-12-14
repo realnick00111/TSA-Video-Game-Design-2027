@@ -31,8 +31,8 @@
   ],
   "name":"test",
   "parent":{
-    "name":"Rooms",
-    "path":"folders/Rooms.yy",
+    "name":"test or temp",
+    "path":"folders/Rooms/test or temp.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

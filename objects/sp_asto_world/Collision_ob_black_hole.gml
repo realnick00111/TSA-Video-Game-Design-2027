@@ -1,0 +1,1 @@
+transition_to(Space_Ship)
