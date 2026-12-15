@@ -1,5 +1,3 @@
-if(instance_exists(obj_level_swich)) obj_level_swich.visible = !obj_level_swich.visible
-instance_destroy(obj_temp_player)
-transition_to(targetRoom)
-instance_create_layer(target_x, target_y, "Instances", obj_temp_player)
-
+// the player is persistent, so move the same one to the new room (never destroy / create it here,
+// Space_Ship has its own player placed in it and you would end up with two)
+transition_to(targetRoom, target_x, target_y)

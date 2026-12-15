@@ -1,3 +1,9 @@
+// stand still while the screen fades out
+if (instance_exists(o_transition) && o_transition.state == states.OUT) {
+	sprite_index = sp_bob;
+	exit;
+}
+
 movex = keyboard_check(vk_right) - keyboard_check(vk_left);
 movey = keyboard_check(vk_down)  - keyboard_check(vk_up);
 

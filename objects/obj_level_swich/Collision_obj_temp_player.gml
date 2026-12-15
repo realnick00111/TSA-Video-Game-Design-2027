@@ -1,4 +1,6 @@
-if(!already_compleated){
+// hidden swiches still follow the player into other rooms, so ignore them there
+// also wait for any transition to finish, or the player gets frozen without changing room
+if(!already_compleated && visible && !instance_exists(o_transition)){
 	//go ot the room
 	transition_to(targetRoom)
 	already_compleated = true

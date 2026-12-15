@@ -25,3 +25,6 @@ sub_image_index = 0
 col = c_black
 //target room
 target_room = noone
+//where to put the player in the new room (undefined = leave them where they are)
+player_x = undefined
+player_y = undefined
