@@ -1,3 +1,7 @@
+// portials destroy all the move points, so empty the list too
+// (points[0] would be a point that is gone, and reading its x crashes)
+if (!instance_exists(obj_move_point)) points = [];
+
 // take the last move 
 var right = keyboard_check_pressed(ord("D"));
 var left  = keyboard_check_pressed(ord("A"));
@@ -32,8 +36,10 @@ if ( (abs(hdir)!=abs(vdir) )&& (hdir != 0 || vdir != 0)) {
 	}		
 }
 if(tick){
-	if(!instance_exists(obj_move_point)) return;
-	//to fix ice movment
+	if(!instance_exists(obj_move_point)) {
+		tick = false;
+		return;
+	}
 	in_motion = true
 	
 	xx = points[0].x

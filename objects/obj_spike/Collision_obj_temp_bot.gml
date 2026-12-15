@@ -1,0 +1,1 @@
+if (spiky) respawn();
