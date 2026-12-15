@@ -13,7 +13,9 @@ switch(state) {
 					obj_temp_player.y = player_y
 				}
 				// level swiches are persistent, only show them in the open world
-				if (instance_exists(obj_level_swich)) obj_level_swich.visible = (target_room == Open_world)
+				// (needs "with": obj_level_swich.visible = ... only changes one of them)
+				var _show_swiches = (target_room == Open_world)
+				with (obj_level_swich) visible = _show_swiches
 				room_goto(target_room)
 			}
 		}

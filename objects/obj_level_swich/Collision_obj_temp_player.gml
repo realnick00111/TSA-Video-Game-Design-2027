@@ -12,7 +12,7 @@ if(!already_compleated && visible && !instance_exists(o_transition)){
 	obj_temp_player.visible = false
 	obj_temp_player.move_speed = 0
 	
-	obj_level_swich.visible = false
+	// o_transition hides the swiches when the room changes
 	
 	
 }
