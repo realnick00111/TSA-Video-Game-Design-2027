@@ -1,7 +1,7 @@
 {
   "FolderOrderSettings":[
-    {"name":"Text","order":7,"path":"folders/Objects/Text.yy",},
     {"name":"cutscene","order":5,"path":"folders/Objects/cutscene.yy",},
+    {"name":"Text","order":7,"path":"folders/Objects/Text.yy",},
     {"name":"UI","order":6,"path":"folders/Objects/UI.yy",},
     {"name":"other","order":15,"path":"folders/Rooms/other.yy",},
     {"name":"player world","order":14,"path":"folders/Rooms/player world.yy",},

@@ -18,10 +18,10 @@
     {"$GMFolder":"","%Name":"Astroid","folderPath":"folders/Objects/Astroid.yy","name":"Astroid","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Cosmetics","folderPath":"folders/Objects/Cosmetics.yy","name":"Cosmetics","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"cutscene","folderPath":"folders/Objects/cutscene.yy","name":"cutscene","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"UI","folderPath":"folders/Objects/UI.yy","name":"UI","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"obj player peces","folderPath":"folders/Objects/obj player peces.yy","name":"obj player peces","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Puzzel Peaces","folderPath":"folders/Objects/Puzzel Peaces.yy","name":"Puzzel Peaces","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Text","folderPath":"folders/Objects/Text.yy","name":"Text","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"UI","folderPath":"folders/Objects/UI.yy","name":"UI","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Paths","folderPath":"folders/Paths.yy","name":"Paths","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Rooms","folderPath":"folders/Rooms.yy","name":"Rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"other","folderPath":"folders/Rooms/other.yy","name":"other","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -58,7 +58,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.16",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"Video Game Design 2027",
   "resources":[
